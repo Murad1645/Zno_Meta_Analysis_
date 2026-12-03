@@ -1,0 +1,20 @@
+cff-version: 1.2.0
+message: "If you use this dataset or code, please cite it as below."
+title: "Validation-aware meta-analysis of doped-ZnO photocatalysts: data and code"
+version: "1.0.0"
+date-released: "2026-12-01"
+license: MIT
+authors:
+  - family-names: "Hossen"
+    given-names: "Md. Murad"
+    affiliation: "Rajshahi University of Engineering & Technology (RUET), Bangladesh"
+  - family-names: "Hossain"
+    given-names: "Md. Nadim"
+    affiliation: "Rajshahi University of Engineering & Technology (RUET), Bangladesh"
+repository-code: "https://github.com/Murad1645/zno-validation-aware-meta-analysis"
+keywords:
+  - meta-analysis
+  - cross-validation
+  - data leakage
+  - photocatalysis
+  - ZnO

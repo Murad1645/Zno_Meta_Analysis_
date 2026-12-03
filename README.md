@@ -96,8 +96,7 @@ reported in the manuscript. Repeated runs can differ in the last floating-point 
 * The dataset is a curated sample of the doped-ZnO literature, not an
   exhaustive census, and the data are dominated by one study per dopant.
   Do not use them to rank dopants or to extract design rules.
-* Archived at Zenodo: https://doi.org/10.5281/zenodo.22648208 (see
-  `CHANGELOG.md` for the version that matches the current manuscript).
+* Each release is archived at Zenodo; the DOI is given on the GitHub release page and in the manuscript.
 
 ## Terminology
 
