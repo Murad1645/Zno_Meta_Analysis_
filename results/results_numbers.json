@@ -1,0 +1,432 @@
+{
+  "n_rows": 59,
+  "n_studies": 11,
+  "n_dopants": 10,
+  "n_effects": 43,
+  "n_studies_E": 10,
+  "n_dopants_E": 9,
+  "pooled": {
+    "mu": 2.042711084893443,
+    "se": 0.35426903654584724,
+    "tau2": 1.1681369297343023,
+    "sigma2": 0.3282152238886769,
+    "I2": 78.0656429641913,
+    "EF": 7.7114873817747265,
+    "lo": 3.851042047106596,
+    "hi": 15.4418042991637,
+    "z": 5.765988201537586,
+    "p": 8.118073990814878e-09
+  },
+  "pooled_loso_range": [
+    6.480991330763271,
+    9.041874624076604
+  ],
+  "pooled_loso_ci_lo_min": 3.2834877935806794,
+  "pooled_loso_ci_hi_max": 18.194620132676462,
+  "pooled_loso_I2_range": [
+    72.91114313849843,
+    87.08855746741224
+  ],
+  "forest": [
+    {
+      "Dopant": "Ag",
+      "k": 5,
+      "studies": 1,
+      "EF": 36.45366878493388,
+      "lo": 24.31629903225124,
+      "hi": 49.65748875818104,
+      "maxEF": 53.666666666666664
+    },
+    {
+      "Dopant": "Na",
+      "k": 4,
+      "studies": 1,
+      "EF": 24.60605284376227,
+      "lo": 15.89004002666399,
+      "hi": 39.057206858721024,
+      "maxEF": 51.68539325842697
+    },
+    {
+      "Dopant": "Ce",
+      "k": 7,
+      "studies": 1,
+      "EF": 21.747573576493515,
+      "lo": 15.457056276552574,
+      "hi": 29.764952488808586,
+      "maxEF": 35.833333333333336
+    },
+    {
+      "Dopant": "Ca",
+      "k": 5,
+      "studies": 1,
+      "EF": 16.108204920681104,
+      "lo": 7.506701486128526,
+      "hi": 36.275331413225075,
+      "maxEF": 47.19343696027634
+    },
+    {
+      "Dopant": "Sr",
+      "k": 6,
+      "studies": 2,
+      "EF": 7.7095050236895135,
+      "lo": 3.7134011984569955,
+      "hi": 16.00593755799699,
+      "maxEF": 20.535714285714285
+    },
+    {
+      "Dopant": "Eu",
+      "k": 1,
+      "studies": 1,
+      "EF": 4.856073690270581,
+      "lo": 4.856073690270581,
+      "hi": 4.856073690270581,
+      "maxEF": 4.856073690270581
+    },
+    {
+      "Dopant": "Co",
+      "k": 2,
+      "studies": 1,
+      "EF": 3.0867274658928228,
+      "lo": 2.3445378151260505,
+      "hi": 4.063865546218487,
+      "maxEF": 4.063865546218487
+    },
+    {
+      "Dopant": "Cu",
+      "k": 10,
+      "studies": 2,
+      "EF": 2.404763782386771,
+      "lo": 2.0030946111501913,
+      "hi": 3.1632160991766134,
+      "maxEF": 6.830392156862746
+    },
+    {
+      "Dopant": "Ni",
+      "k": 3,
+      "studies": 1,
+      "EF": 2.214789026555414,
+      "lo": 1.6563360881542701,
+      "hi": 3.070247933884298,
+      "maxEF": 3.0702479338842976
+    }
+  ],
+  "U_dopant_given_study": 0.9762250819343798,
+  "NMI": 0.926457427335362,
+  "n_single_study_dopants_all": 8,
+  "n_single_study_dopants_E": 7,
+  "dopants_in_two_studies": [
+    "Cu",
+    "Sr"
+  ],
+  "study_identity_R2_lograte": 0.6979393353968981,
+  "dopant_identity_R2_lograte": 0.5909380376777903,
+  "leakage_table": [
+    {
+      "Model": "Random Forest",
+      "Random 5-fold": 0.7858532527605201,
+      "Leave-one-study-out": 0.08439969616087117,
+      "Leave-one-dopant-out": 0.20898140486943106,
+      "Optimism gap (random - study)": 0.7014535565996489
+    },
+    {
+      "Model": "Extra Trees",
+      "Random 5-fold": 0.714412017156624,
+      "Leave-one-study-out": -0.009466363175351544,
+      "Leave-one-dopant-out": 0.0746498566638838,
+      "Optimism gap (random - study)": 0.7238783803319755
+    },
+    {
+      "Model": "Gradient Boosting",
+      "Random 5-fold": 0.7181106756421636,
+      "Leave-one-study-out": 0.21363649126868278,
+      "Leave-one-dopant-out": 0.34901826164986294,
+      "Optimism gap (random - study)": 0.5044741843734808
+    },
+    {
+      "Model": "Hist. Gradient Boosting",
+      "Random 5-fold": 0.475892031696999,
+      "Leave-one-study-out": -0.060801423462232274,
+      "Leave-one-dopant-out": -0.1722096162223512,
+      "Optimism gap (random - study)": 0.5366934551592313
+    },
+    {
+      "Model": "Ridge (linear)",
+      "Random 5-fold": 0.6599200351087655,
+      "Leave-one-study-out": 0.18045145344270586,
+      "Leave-one-dopant-out": 0.24498081551184592,
+      "Optimism gap (random - study)": 0.47946858166605966
+    },
+    {
+      "Model": "SVR (RBF)",
+      "Random 5-fold": 0.6632615049646112,
+      "Leave-one-study-out": -0.15465638581099883,
+      "Leave-one-dopant-out": -0.16824017815979442,
+      "Optimism gap (random - study)": 0.8179178907756101
+    },
+    {
+      "Model": "k-NN (k=5)",
+      "Random 5-fold": 0.5982679702738658,
+      "Leave-one-study-out": -0.3143605745356217,
+      "Leave-one-dopant-out": -0.3152452486642139,
+      "Optimism gap (random - study)": 0.9126285448094875
+    }
+  ],
+  "leakage_rf": {
+    "random": 0.7858532527605201,
+    "study": 0.08439969616087117,
+    "dopant": 0.20898140486943106
+  },
+  "leakage_mean_gap": 0.6680735133879276,
+  "leakage_study_range": [
+    -0.3143605745356217,
+    0.21363649126868278
+  ],
+  "leakage_dopant_range": [
+    -0.3152452486642139,
+    0.34901826164986294
+  ],
+  "leakage_rand_range": [
+    0.475892031696999,
+    0.7858532527605201
+  ],
+  "foldwise": [
+    {
+      "Scheme": "Random 5-fold",
+      "Pooled OOF R2": 0.7858532527605201,
+      "Fold-wise mean R2": 0.7906470093816407,
+      "Fold-wise median R2": 0.7672659063882814,
+      "Fold-wise SD": 0.08912309411167887,
+      "Folds (>=2 points)": 5
+    },
+    {
+      "Scheme": "Leave-one-study-out",
+      "Pooled OOF R2": 0.08439969616087117,
+      "Fold-wise mean R2": -5.617296954048753,
+      "Fold-wise median R2": -2.7945843648239133,
+      "Fold-wise SD": 10.382519926167928,
+      "Folds (>=2 points)": 10
+    },
+    {
+      "Scheme": "Leave-one-dopant-out",
+      "Pooled OOF R2": 0.20898140486943106,
+      "Fold-wise mean R2": -2.2845731720828133,
+      "Fold-wise median R2": -0.6099976332339838,
+      "Fold-wise SD": 3.4740447661809135,
+      "Folds (>=2 points)": 8
+    }
+  ],
+  "within_reaction_cv": [
+    {
+      "Model": "Random Forest",
+      "n": 27,
+      "studies": 5,
+      "Random 5-fold": 0.6663466260835382,
+      "Leave-one-study-out": -0.3484370224921636,
+      "Gap": 1.0147836485757018
+    },
+    {
+      "Model": "Extra Trees",
+      "n": 27,
+      "studies": 5,
+      "Random 5-fold": 0.6214982474181889,
+      "Leave-one-study-out": -0.19993118082360173,
+      "Gap": 0.8214294282417907
+    },
+    {
+      "Model": "Gradient Boosting",
+      "n": 27,
+      "studies": 5,
+      "Random 5-fold": 0.6651549025457593,
+      "Leave-one-study-out": -0.46127349021425457,
+      "Gap": 1.1264283927600138
+    },
+    {
+      "Model": "Hist. Gradient Boosting",
+      "n": 27,
+      "studies": 5,
+      "Random 5-fold": -0.020140536072193127,
+      "Leave-one-study-out": -0.4831530108215534,
+      "Gap": 0.46301247474936025
+    },
+    {
+      "Model": "Ridge (linear)",
+      "n": 27,
+      "studies": 5,
+      "Random 5-fold": 0.42635329694920654,
+      "Leave-one-study-out": -1.1258085262105402,
+      "Gap": 1.5521618231597467
+    },
+    {
+      "Model": "SVR (RBF)",
+      "n": 27,
+      "studies": 5,
+      "Random 5-fold": 0.4610666480532154,
+      "Leave-one-study-out": -0.9412187778260628,
+      "Gap": 1.402285425879278
+    },
+    {
+      "Model": "k-NN (k=5)",
+      "n": 27,
+      "studies": 5,
+      "Random 5-fold": 0.31685709911812976,
+      "Leave-one-study-out": -1.5891304209902568,
+      "Gap": 1.9059875201083867
+    }
+  ],
+  "comm_abs": {
+    "unique_periodic": 0.03762882058262751,
+    "unique_experimental": 0.3682803786993062,
+    "shared": 0.37482696228442036,
+    "total": 0.7807361615663541
+  },
+  "comm_ef": {
+    "unique_periodic": -0.008252390676458221,
+    "unique_experimental": 0.29160170914487404,
+    "shared": 0.5440178261609515,
+    "total": 0.8273671446293672
+  },
+  "moderators": [
+    {
+      "feature": "Radius_Mismatch",
+      "rho": 0.7364081197050363,
+      "p": 0.023655352808501486,
+      "lo": 0.14285714285714285,
+      "hi": 0.9824599542334096
+    },
+    {
+      "feature": "Electronegativity_Mismatch",
+      "rho": 0.6166666666666666,
+      "p": 0.07692880993776312,
+      "lo": -0.15306501547987614,
+      "hi": 0.9449541284403669
+    },
+    {
+      "feature": "Atomic_Weight",
+      "rho": 0.08333333333333334,
+      "p": 0.831214097710308,
+      "lo": -0.7222859327217125,
+      "hi": 0.8421052631578948
+    },
+    {
+      "feature": "Charge_Mismatch",
+      "rho": -0.3872983346207417,
+      "p": 0.30309053373487255,
+      "lo": -0.846510066252827,
+      "hi": 0.22841609628806434
+    }
+  ],
+  "control_min": 1.2,
+  "control_max": 1708.6000000000001,
+  "control_spread": 1423.8333333333335,
+  "doped_min": 28.714285714285715,
+  "doped_max": 3404.066666666667,
+  "doped_spread": 118.54958540630183,
+  "control_row_spread": 1881.1666666666667,
+  "baseline_by_type": [
+    {
+      "Reaction type": "Photocatalytic_H2",
+      "Studies": 4,
+      "Control min": 1.2,
+      "Control max": 34.74,
+      "Max/min control": 28.950000000000003,
+      "Doped min": 28.714285714285715,
+      "Doped max": 745.0,
+      "Effect sizes": 22,
+      "Geometric-mean EF": 21.823348840003213
+    },
+    {
+      "Reaction type": "Photoreforming",
+      "Studies": 3,
+      "Control min": 81.0,
+      "Control max": 145.2,
+      "Max/min control": 1.7925925925925925,
+      "Doped min": 317.6666666666667,
+      "Doped max": 378.34000000000003,
+      "Effect sizes": 10,
+      "Geometric-mean EF": 2.9825162311465943
+    },
+    {
+      "Reaction type": "H2S splitting",
+      "Studies": 1,
+      "Control min": 1708.6000000000001,
+      "Control max": 1708.6000000000001,
+      "Max/min control": 1.0,
+      "Doped min": 3404.066666666667,
+      "Doped max": 3404.066666666667,
+      "Effect sizes": 6,
+      "Geometric-mean EF": 2.0030946111501913
+    },
+    {
+      "Reaction type": "PEC Water Splitting",
+      "Studies": 1,
+      "Control min": 595.0,
+      "Control max": 595.0,
+      "Max/min control": 1.0,
+      "Doped min": 1906.5,
+      "Doped max": 1906.5,
+      "Effect sizes": 2,
+      "Geometric-mean EF": 3.0867274658928228
+    },
+    {
+      "Reaction type": "Plasma-Assisted Water Splitting",
+      "Studies": 1,
+      "Control min": 56.0,
+      "Control max": 56.0,
+      "Max/min control": 1.0,
+      "Doped min": 915.3333333333334,
+      "Doped max": 915.3333333333334,
+      "Effect sizes": 3,
+      "Geometric-mean EF": 16.00593755799699
+    }
+  ],
+  "subgroup_EF": {
+    "H2S splitting": 2.0030946111501913,
+    "PEC Water Splitting": 3.0867274658928228,
+    "Photocatalytic_H2": 21.823348840003213,
+    "Photoreforming": 2.9825162311465943,
+    "Plasma-Assisted Water Splitting": 16.00593755799699
+  },
+  "photocat_control_vs_ef": [
+    -0.10477246033554907,
+    0.6426323007285936,
+    22
+  ],
+  "ranks": {
+    "Ag": {
+      "absolute": 5.0,
+      "enhancement": 1.0
+    },
+    "Ca": {
+      "absolute": 3.0,
+      "enhancement": 4.0
+    },
+    "Ce": {
+      "absolute": 9.0,
+      "enhancement": 3.0
+    },
+    "Co": {
+      "absolute": 2.0,
+      "enhancement": 7.0
+    },
+    "Cu": {
+      "absolute": 1.0,
+      "enhancement": 8.0
+    },
+    "Eu": {
+      "absolute": 8.0,
+      "enhancement": 6.0
+    },
+    "Na": {
+      "absolute": 4.0,
+      "enhancement": 2.0
+    },
+    "Ni": {
+      "absolute": 7.0,
+      "enhancement": 9.0
+    },
+    "Sr": {
+      "absolute": 6.0,
+      "enhancement": 5.0
+    }
+  }
+}

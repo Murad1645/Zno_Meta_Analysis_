@@ -1,0 +1,11 @@
+Paper_ID,control_mean,control_min,control_max,n_controls,reaction_type,dopant,doped_mean
+40,1.2,1.2,1.2,1,Photocatalytic_H2,Ce,28.714285714285715
+15,15.0,15.0,15.0,1,Photocatalytic_H2,Ag,589.6
+2,26.7,26.7,26.7,1,Photocatalytic_H2,Na,745.0
+49,34.74,34.74,34.74,1,Photocatalytic_H2,Ca,700.93
+54,56.0,56.0,56.0,1,Plasma-Assisted Water Splitting,Sr,915.3333333333334
+34,81.0,81.0,81.0,1,Photoreforming,Sr,317.6666666666667
+5,102.0,102.0,102.0,1,Photoreforming,Cu,378.34000000000003
+7,145.2,145.2,145.2,1,Photoreforming,Ni,332.1666666666667
+23,595.0,595.0,595.0,1,PEC Water Splitting,Co,1906.5
+4,1708.6000000000001,1365.2,2257.4,6,H2S splitting,Cu,3404.066666666667
